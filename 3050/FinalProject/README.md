@@ -1,6 +1,6 @@
-# Automated soil-moisture drought monitoring for Iowa (SMAP L4 / ERA5-Land)
+# Automated soil-moisture drought monitoring in the State of Iowa using satellite (SMAP L4) and Reanalysis based (ERA5-Land) soil moisture product
 
-SEES 3050 Geospatial Programming, Fall 2026 — final project
+SEES 3050 Geospatial Programming, Fall 2026, Final Project
 Quazi Umme Rukiya (qrukiya), University of Iowa
 
 The workflow turns satellite (SMAP L4) and reanalysis (ERA5-Land) soil moisture into county drought maps
