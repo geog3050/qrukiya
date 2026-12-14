@@ -1,0 +1,28 @@
+{
+  "earth_engine_project": "marc-457923",
+  "study_area": {"state": "IA", "counties": null},
+  "folders": {"outputs": "outputs", "cache": "data/cache"},
+  "months": [4, 5, 6, 7, 8, 9, 10],
+  "drought": {
+    "percentile": 20,
+    "severe": 10,
+    "county_area_pct": 25,
+    "pool_months": 1,
+    "smooth_months": 1,
+    "min_valid_frac": 0.75
+  },
+  "runs": [
+    {"dataset": "SMAP", "layer": "sm_rootzone", "years": [2015, 2026], "baseline": [2015, 2025], "map_month": "2023-06"},
+    {"dataset": "SMAP", "layer": "sm_surface", "years": [2015, 2026], "baseline": [2015, 2025], "map_month": "2023-06"},
+    {"dataset": "ERA5-Land", "layer": "sm_rootzone", "years": [2000, 2025], "baseline": [1990, 2025], "map_month": "2012-07"},
+    {"dataset": "ERA5-Land", "layer": "sm_surface", "years": [2000, 2025], "baseline": [1990, 2025], "map_month": "2012-07"}
+  ],
+  "data_check": {"snapshot_month": "2023-07"},
+  "baseline_check": {"short": [2015, 2025], "long": [1990, 2025], "compare_years": [2015, 2025]},
+  "usdm": {
+    "years": [2000, 2025],
+    "periods": {"SMAP": [[2015, 2025]], "ERA5-Land": [[2000, 2025], [2015, 2025]]},
+    "lags": [-3, 3]
+  },
+  "arcgis_test": {"months": ["2019-07", "2021-06", "2023-06", "2026-05"]}
+}

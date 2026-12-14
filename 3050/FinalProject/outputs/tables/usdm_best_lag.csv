@@ -1,0 +1,7 @@
+product,layer,period,lag_months,spearman
+ERA5-Land,sm_rootzone,2000-2025,1,0.597
+ERA5-Land,sm_rootzone,2015-2025,1,0.612
+ERA5-Land,sm_surface,2000-2025,1,0.565
+ERA5-Land,sm_surface,2015-2025,1,0.578
+SMAP,sm_rootzone,2015-2025,1,0.668
+SMAP,sm_surface,2015-2025,1,0.673

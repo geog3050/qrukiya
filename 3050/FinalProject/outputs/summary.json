@@ -1,0 +1,256 @@
+{
+  "runs": [
+    {
+      "tag": "smap_rootzone_IA",
+      "months": 84,
+      "lowest_percentile": 2.86
+    },
+    {
+      "tag": "smap_surface_IA",
+      "months": 84,
+      "lowest_percentile": 2.86
+    },
+    {
+      "tag": "era5land_rootzone_IA",
+      "months": 182,
+      "lowest_percentile": 0.92
+    },
+    {
+      "tag": "era5land_surface_IA",
+      "months": 182,
+      "lowest_percentile": 0.92
+    }
+  ],
+  "smap_inventory": {
+    "months": 84,
+    "missing_months": [],
+    "valid_rootzone_cells_min": 1715
+  },
+  "baseline_check": [
+    {
+      "layer": "sm_surface",
+      "pearson_r_area": 0.97,
+      "spearman_rho_area": 0.968,
+      "pixel_agreement": 0.941,
+      "cohen_kappa": 0.816,
+      "POD_short_vs_long": 0.768,
+      "FAR_short_vs_long": 0.043,
+      "mean_area_short_pct": 17.762,
+      "mean_area_long_pct": 22.135
+    },
+    {
+      "layer": "sm_rootzone",
+      "pearson_r_area": 0.966,
+      "spearman_rho_area": 0.967,
+      "pixel_agreement": 0.934,
+      "cohen_kappa": 0.802,
+      "POD_short_vs_long": 0.75,
+      "FAR_short_vs_long": 0.039,
+      "mean_area_short_pct": 18.324,
+      "mean_area_long_pct": 23.547
+    }
+  ],
+  "usdm": [
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2000-2025",
+      "level": "D1+",
+      "n": 18018,
+      "spearman": 0.585,
+      "kappa": 0.532,
+      "POD": 0.679,
+      "FAR": 0.38,
+      "CSI": 0.48,
+      "bias_pp": 4.209
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2000-2025",
+      "level": "D2+",
+      "n": 18018,
+      "spearman": 0.555,
+      "kappa": 0.498,
+      "POD": 0.604,
+      "FAR": 0.481,
+      "CSI": 0.387,
+      "bias_pp": 2.755
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "level": "D1+",
+      "n": 7623,
+      "spearman": 0.582,
+      "kappa": 0.525,
+      "POD": 0.664,
+      "FAR": 0.369,
+      "CSI": 0.478,
+      "bias_pp": 3.277
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "level": "D2+",
+      "n": 7623,
+      "spearman": 0.519,
+      "kappa": 0.41,
+      "POD": 0.51,
+      "FAR": 0.549,
+      "CSI": 0.314,
+      "bias_pp": 2.755
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2000-2025",
+      "level": "D1+",
+      "n": 18018,
+      "spearman": 0.415,
+      "kappa": 0.378,
+      "POD": 0.541,
+      "FAR": 0.482,
+      "CSI": 0.36,
+      "bias_pp": 3.45
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2000-2025",
+      "level": "D2+",
+      "n": 18018,
+      "spearman": 0.328,
+      "kappa": 0.275,
+      "POD": 0.381,
+      "FAR": 0.658,
+      "CSI": 0.22,
+      "bias_pp": 2.021
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "level": "D1+",
+      "n": 7623,
+      "spearman": 0.435,
+      "kappa": 0.378,
+      "POD": 0.525,
+      "FAR": 0.461,
+      "CSI": 0.362,
+      "bias_pp": 1.971
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "level": "D2+",
+      "n": 7623,
+      "spearman": 0.328,
+      "kappa": 0.255,
+      "POD": 0.35,
+      "FAR": 0.67,
+      "CSI": 0.204,
+      "bias_pp": 2.072
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "level": "D1+",
+      "n": 7623,
+      "spearman": 0.665,
+      "kappa": 0.587,
+      "POD": 0.632,
+      "FAR": 0.26,
+      "CSI": 0.517,
+      "bias_pp": -1.838
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "level": "D2+",
+      "n": 7623,
+      "spearman": 0.509,
+      "kappa": 0.411,
+      "POD": 0.481,
+      "FAR": 0.528,
+      "CSI": 0.313,
+      "bias_pp": 0.921
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "level": "D1+",
+      "n": 7623,
+      "spearman": 0.564,
+      "kappa": 0.491,
+      "POD": 0.564,
+      "FAR": 0.34,
+      "CSI": 0.437,
+      "bias_pp": -2.037
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "level": "D2+",
+      "n": 7623,
+      "spearman": 0.42,
+      "kappa": 0.317,
+      "POD": 0.393,
+      "FAR": 0.609,
+      "CSI": 0.244,
+      "bias_pp": 1.039
+    }
+  ],
+  "usdm_best_lag": [
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2000-2025",
+      "lag_months": 1,
+      "spearman": 0.597
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "lag_months": 1,
+      "spearman": 0.612
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2000-2025",
+      "lag_months": 1,
+      "spearman": 0.565
+    },
+    {
+      "product": "ERA5-Land",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "lag_months": 1,
+      "spearman": 0.578
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_rootzone",
+      "period": "2015-2025",
+      "lag_months": 1,
+      "spearman": 0.668
+    },
+    {
+      "product": "SMAP",
+      "layer": "sm_surface",
+      "period": "2015-2025",
+      "lag_months": 1,
+      "spearman": 0.673
+    }
+  ],
+  "runtime_s": 36
+}

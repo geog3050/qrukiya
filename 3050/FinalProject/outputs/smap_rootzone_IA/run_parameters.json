@@ -1,0 +1,29 @@
+{
+  "dataset": "SMAP",
+  "layer": "sm_rootzone",
+  "state": "IA",
+  "counties": null,
+  "years": [
+    2015,
+    2026
+  ],
+  "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "baseline": [
+    2015,
+    2025
+  ],
+  "percentile": 20,
+  "severe": 10,
+  "county_area_pct": 25,
+  "pool_months": 1,
+  "smooth_months": 1,
+  "min_valid_frac": 0.75
+}

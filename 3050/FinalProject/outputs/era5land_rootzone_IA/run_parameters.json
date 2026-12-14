@@ -1,0 +1,29 @@
+{
+  "dataset": "ERA5-Land",
+  "layer": "sm_rootzone",
+  "state": "IA",
+  "counties": null,
+  "years": [
+    2000,
+    2025
+  ],
+  "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "baseline": [
+    1990,
+    2025
+  ],
+  "percentile": 20,
+  "severe": 10,
+  "county_area_pct": 25,
+  "pool_months": 1,
+  "smooth_months": 1,
+  "min_valid_frac": 0.75
+}

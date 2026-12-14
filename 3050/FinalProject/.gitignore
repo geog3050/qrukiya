@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.gdb/
+*.lock
+outputs/arcgis_test/
+outputs/toolbox_runs/
