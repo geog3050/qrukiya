@@ -1,4 +1,4 @@
-# Automated soil-moisture drought monitoring in the State of Iowa using satellite (SMAP L4) and Reanalysis based (ERA5-Land) soil moisture product
+# Automated soil-moisture drought monitoring in Iowa using satellite (SMAP L4) and reanalysis-based (ERA5-Land) soil moisture products
 
 SEES 3050 Geospatial Programming, Fall 2026, Final Project
 Quazi Umme Rukiya (qrukiya), University of Iowa
@@ -38,6 +38,9 @@ FinalProject/
 ├── gee_app/
 │   ├── drought_viewer.js    Earth Engine app: dropdowns for dataset, layer, year, month (optional)
 │   └── README.md            how to upload the tables and publish the app
+├── docs/
+│   ├── workflow_diagram.png workflow diagram
+│   └── make_workflow.py     script that draws the diagram
 ├── data/cache/              downloaded inputs (raw data, kept separate from outputs)
 │   ├── SMAP_IA/             SMAP L4 monthly means + valid 3-hourly counts, one NetCDF per month
 │   ├── ERA5-Land_IA/        ERA5-Land monthly soil moisture, one NetCDF per year
