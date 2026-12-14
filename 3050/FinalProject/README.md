@@ -53,12 +53,12 @@ FinalProject/
 
 | Dataset | Source | Access in the code | Resolution | Period used |
 |---|---|---|---|---|
-| SMAP L4 soil moisture, V8 (`sm_surface` 0–5 cm, `sm_rootzone` 0–100 cm) | NASA NSIDC, `NASA/SMAP/SPL4SMGP/008` | Google Earth Engine, monthly means computed on the server | 3-hourly, ~11 km as served by Earth Engine (native 9 km EASE-Grid 2.0) | 2015–2026, Apr–Oct |
-| ERA5-Land soil moisture, layers 1–3 | ECMWF / Copernicus, `ECMWF/ERA5_LAND/MONTHLY_AGGR` | Google Earth Engine | monthly, 0.1° | 1990–2025, Apr–Oct |
+| SMAP L4 soil moisture, V8 (`sm_surface` 0–5 cm, `sm_rootzone` 0–100 cm) | NASA NSIDC, `NASA/SMAP/SPL4SMGP/008` | Google Earth Engine, monthly means computed on the server | 3-hourly, ~10.6 km as served by Earth Engine (native 9 km EASE-Grid 2.0) | 2015–2026, Apr–Oct |
+| ERA5-Land soil moisture, layers 1–3 | ECMWF / Copernicus, `ECMWF/ERA5_LAND/MONTHLY_AGGR` | Google Earth Engine | monthly, 0.1° | 1990–2025 baseline, 2000–2025 analysed, Apr–Oct |
 | US Drought Monitor county statistics | National Drought Mitigation Center, usdmdataservices.unl.edu | REST API (`CountyStatistics`) | weekly, county | 2000–2025 |
 | County boundaries | US Census cartographic boundaries 2022 (1:500k) | downloaded once | vector | — |
 
-All inputs used for the report are already in `data/cache` (about 15 MB), so the workflow reruns
+All inputs used for the report are already in `data/cache` (about 8 MB), so the workflow reruns
 **without an Earth Engine account**. Earth Engine is contacted only when a month is missing from the cache
 (for example a new month, a different state, or a deleted cache).
 
@@ -80,8 +80,8 @@ the first download opens a browser sign-in.
 From the `FinalProject` folder:
 
 ```
-python run_pipeline.py                 # full workflow, about 2 minutes with the cache
-python tests/test_vs_arcgis.py         # ArcGIS Pro test (needs ArcPy)
+python run_pipeline.py                 
+python tests/test_vs_arcgis.py         
 ```
 
 ArcGIS Pro toolbox: Catalog → Toolboxes → Add Toolbox → `toolbox/SEES3050_Drought.pyt`.
@@ -133,9 +133,12 @@ To run another area, change `study_area` in `config.json` (e.g. `{"state": "NE",
 | `drought_tool.usdm_class()` | percentiles → class codes D0–D4 |
 | `drought_tool.build_pieces()` | grid + counties → pixel × county pieces with areas (EPSG:5070) |
 | `drought_tool.county_table()` | percentiles + pieces → county and study-area statistics |
+| `drought_tool.longest_run()` | county table → longest run of drought months per county |
+| `drought_tool.make_maps()` | pixel classes + county results → 3-panel map (PNG) |
 | `validation.data_inventory()` | run result → valid cells, value ranges, valid counts, missing months |
 | `validation.baseline_check()` | ERA5-Land run → agreement between short and long baselines |
 | `validation.usdm_validation()` | runs + USDM → metrics, best lag, figures |
+| `gee_export.export_gee_tables()` | run results → county tables for the Earth Engine viewer |
 | `drought_tool.publish()` | run result → ArcGIS Online hosted layer (optional, ArcGIS API for Python) |
 
 ## Checks and tests
