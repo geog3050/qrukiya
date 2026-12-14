@@ -20,35 +20,31 @@ Web viewer (Google Earth Engine): https://marc-457923.projects.earthengine.app/v
    soil moisture lead the USDM?
 
 ## Folder layout
-
-```
-FinalProject/
-├── README.md
-├── config.json              all settings (study area, years, thresholds, folders, runs)
-├── requirements.txt         Python packages
-├── run_pipeline.py          runs the whole workflow from config.json
-├── src/
-│   ├── drought_tool.py      data access, percentiles, USDM classes, county statistics, maps, publish()
-│   ├── validation.py        data check, snapshot map, baseline check, USDM validation, class figures
-│   └── gee_export.py        county tables for the Earth Engine viewer
-├── tests/
-│   └── test_vs_arcgis.py    county areas recomputed with ArcGIS Pro tools and compared
-├── toolbox/
-│   └── SEES3050_Drought.pyt ArcGIS Pro toolbox: 1 Run Drought Analysis, 2 Show Drought Month
-├── gee_app/
-│   ├── drought_viewer.js    Earth Engine app: dropdowns for dataset, layer, year, month (optional)
-│   └── README.md            how to upload the tables and publish the app
-├── docs/
-│   ├── workflow_diagram.png workflow diagram
-│   └── make_workflow.py     script that draws the diagram
-├── data/cache/              downloaded inputs (raw data, kept separate from outputs)
-│   ├── SMAP_IA/             SMAP L4 monthly means + valid 3-hourly counts, one NetCDF per month
-│   ├── ERA5-Land_IA/        ERA5-Land monthly soil moisture, one NetCDF per year
-│   ├── usdm/                USDM weekly county statistics, one file per year
-│   └── counties_IA.gpkg     Census county boundaries
-└── outputs/                 everything the code produces (tables, figures, GeoPackages, logs)
-```
-
+| Folder / file | What it contains |
+|---|---|
+| **Main** | |
+| `run_pipeline.py` | Runs the whole workflow from `config.json` |
+| `config.json` | All settings: study area, years, thresholds, folders, runs |
+| `requirements.txt` | Python packages |
+| **`src/`** – code | |
+| `drought_tool.py` | Data access, percentiles, USDM classes, county statistics, maps, `publish()` |
+| `validation.py` | Data check, snapshot map, baseline check, USDM validation, class figures |
+| `gee_export.py` | County tables for the Earth Engine viewer |
+| **`tests/`** | |
+| `test_vs_arcgis.py` | County areas recomputed with ArcGIS Pro tools and compared |
+| **`toolbox/`** | |
+| `SEES3050_Drought.pyt` | ArcGIS Pro toolbox: *Run Drought Analysis*, *Show Drought Month* |
+| **`gee_app/`** – web viewer (optional) | |
+| `drought_viewer.js` | Earth Engine app with dataset, layer, year and month dropdowns |
+| `README.md` | How to upload the tables and publish the app |
+| **`docs/`** | |
+| `workflow_diagram.png`, `make_workflow.py` | Workflow diagram and the script that draws it |
+| **`data/cache/`** – inputs, kept separate from outputs | |
+| `SMAP_IA/` | SMAP L4 monthly means + valid 3-hourly counts, one NetCDF per month |
+| `ERA5-Land_IA/` | ERA5-Land monthly soil moisture, one NetCDF per year |
+| `usdm/` | USDM weekly county statistics, one file per year |
+| `counties_IA.gpkg` | Census county boundaries |
+| **`outputs/`** | Everything the code produces: tables, figures, GeoPackages, logs |
 ## Data
 
 | Dataset | Source | Access in the code | Resolution | Period used |
