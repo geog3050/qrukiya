@@ -38,6 +38,7 @@ Web viewer (Google Earth Engine): https://marc-457923.projects.earthengine.app/v
 | `drought_viewer.js` | Earth Engine app with dataset, layer, year and month dropdowns |
 | `README.md` | How to upload the tables and publish the app |
 | **`docs/`** | |
+| **`Code_Collection/`** – development notebooks | Early Colab and ArcGIS Pro notebooks; superseded by `run_pipeline.py` |
 | `workflow_diagram.png`, `make_workflow.py` | Workflow diagram and the script that draws it |
 | **`data/cache/`** – inputs, kept separate from outputs | |
 | `SMAP_IA/` | SMAP L4 monthly means + valid 3-hourly counts, one NetCDF per month |
