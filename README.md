@@ -1,4 +1,4 @@
-# SEES 3050 Geospatial Programming Portfolio
+# SEES 3050 Geospatial Programming Portfolio:
 
 
 This repository contains coursework for SEES 3050 at the University of Iowa. The final project uses Python, ArcGIS Pro, and Google Earth Engine to map and compare county-level soil moisture drought across Iowa.
