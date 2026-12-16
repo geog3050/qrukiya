@@ -22,3 +22,6 @@ I’m a Geography master’s student and graduate research assistant at the Univ
 - [Assignment 2](3050/Assignment_02.py.pdf)
 - [Assignment 3](3050/Assignment3)
 - [Final project: Automated soil moisture drought monitoring for Iowa](3050/FinalProject)
+
+
+[Browse the coursework folder](3050/)
